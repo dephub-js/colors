@@ -1,7 +1,7 @@
 {
   "name": "@dephub/colors",
   "type": "module",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A tiny, zero-dependency, ESM-only library for styling terminal text with ANSI colors and text styles.",
   "types": "./dist/index.d.ts",
   "main": "./dist/index.js",
@@ -17,8 +17,7 @@
     "clean": "rm -rf dist",
     "prepack": "pnpm check && pnpm build",
     "pack": "pnpm pack",
-    "build": "vite build",
-    "dev": "vite build -w --mode development"
+    "build": "tsb build"
   },
   "keywords": [
     "ansi",
@@ -70,15 +69,12 @@
     "access": "public"
   },
   "devDependencies": {
-    "@dephub/eslint-ts": "^1.0.5",
-    "@dephub/glob": "^1.0.2",
-    "@dephub/path": "^2.0.0",
-    "@types/node": "^26.6.6",
-    "eslint": "^10.14.0",
-    "prettier": "^3.9.10",
-    "typescript": "6.0.3",
-    "vite": "^8.3.6",
-    "vite-plugin-dts": "^5.1.2"
+    "@dephub/eslint-ts": "^1.1.0",
+    "@dephub/tsb": "^1.0.3",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "typescript": "6.0.3"
   },
   "imports": {
     "#/*": "./src/*"
